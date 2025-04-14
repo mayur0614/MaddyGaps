@@ -84,7 +84,6 @@ fun HomeScreen(navController: NavController) {
                     kotlinx.coroutines.delay(200) // adjust as needed
                 }
             }
-
             // ✅ Handle hardware back
             BackHandler(enabled = true) {
                 if (webView?.canGoBack() == true) {
