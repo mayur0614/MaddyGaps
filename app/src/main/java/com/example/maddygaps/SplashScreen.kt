@@ -47,7 +47,7 @@ fun SplashScreen(navController: NavController) {
             style = MaterialTheme.typography.bodyMedium.copy(fontSize = 16.sp),
             modifier = Modifier
                 .align(Alignment.BottomCenter)
-                .padding(bottom = 32.dp)
+                .padding(bottom = 64.dp)
         )
     }
 }
